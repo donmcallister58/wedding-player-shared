@@ -4,6 +4,14 @@ All notable changes to `wedding-player-shared`. Format follows [Keep a Changelog
 
 ## Unreleased
 
+### Settings > Account plan clarity (iOS 3.1.4, wp314-acctplan; Don yes 3 Dec 2026)
+
+- `settings.account.premium.badge`: now "PAID ONCE" (was "ACTIVE MEMBER"). Full Access is a one-off purchase, and two couples have asked to cancel a subscription they never had.
+- `settings.account.premium.caption` (new): "No subscription, so nothing renews and there's nothing to cancel." Shown under the Full Access title. iOS and Android.
+- `settings.account.venue.renews` "Renews on %@", `settings.account.venue.trialEnds` "Free month ends on %@. Renews after that unless you cancel.", `settings.account.venue.ends` "Ends on %@. It won't renew.", `settings.account.venue.familyShared` "Shared with you through Family Sharing." (new): the Pro caption, from StoreKit subscription status. `%@` is a long date in the user's locale ("4 January 2027"). iOS only (Play Billing gives no renewal date on the device).
+- `settings.account.manage.title` "Manage Subscription", `settings.account.manage.caption` "Change your plan or cancel.", `settings.account.manage.a11yHint.ios` / `.android` (new): the Pro row that opens Apple's or Google Play's own subscription page.
+- VERSION unchanged (no tag on this branch; the 3.1.4 cycle pins by commit).
+
 ### Paywall close button (iOS 3.1.3, paywall122)
 
 - `paywall.dismiss.a11y`: now "Close" (was "Dismiss"), the VoiceOver label of the close (X) button. iOS reads it on the Full Access paywall and on the note from Don and Nic (TeamNoteView); Android picks up the same value from this file. Value change only, no new key, so VERSION stays 1.0.112 (Don 2026-10-31).
