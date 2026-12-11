@@ -353,8 +353,8 @@
   "settings.moments.subtitle":                 "Tap to add, edit, or reorder moments",
 
   "settings.crossfade.toggle":                 "Crossfade between tracks",
-  "settings.crossfade.toggle.caption":         "Songs next to each other in a moment overlap by %d seconds. This works between Wedding Player Originals and imported files, and between Apple Music songs that play to their natural end.",
-  "settings.crossfade.toggle.caption.noAppleMusic":"Songs next to each other in a moment overlap by %d seconds. This works between Wedding Player Originals and imported files. Apple Music songs crossfade on iOS 18 or later.",
+  "settings.crossfade.toggle.caption":         "Songs next to each other in a moment overlap by %d seconds when both are Wedding Player Originals or imported files.",
+  "settings.crossfade.toggle.caption.noAppleMusic":"Songs next to each other in a moment overlap by %d seconds when both are Wedding Player Originals or imported files.",
   "settings.fadeOut.label":                    "Fade duration",
   "settings.fadeOut.caption":                  "How long every fade takes. Used by the Fade out and Next Track buttons, and by songs with Fade in or Fade out switched on.",
   "settings.fadeOut.value":                    "%ds",
