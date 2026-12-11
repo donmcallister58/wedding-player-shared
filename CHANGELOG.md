@@ -4,6 +4,15 @@ All notable changes to `wedding-player-shared`. Format follows [Keep a Changelog
 
 ## Unreleased
 
+### Review ask, Option A (iOS 3.1.4, wp314-w3-reviewask; Don yes 11 Dec 2026)
+
+- `review.banner`: now "Leave a review" (was "Love Wedding Player? Leave a review"). The banner no longer asks how the user feels.
+- `rating.prompt.feedback`: now "Send feedback" (was "Something not right? Tell us first"). One neutral label for everyone, never a mood split.
+- `postWedding.cta.review`: now "Write a review" (was "Leave a Review"). The button opens the App Store write-review page; it never calls the system rating prompt.
+- `rating.feedback.noMail.title` "Email us at support@weddingplayer.app", `rating.feedback.noMail.body`, `rating.feedback.noMail.copy` "Copy address", `rating.feedback.noMail.ok` "OK" (new): the alert shown when Send feedback is tapped and the device has no Mail account, so the tap is never silent.
+- iOS retires its rating pre-prompt sheet, so `rating.prompt.title`, `rating.prompt.body` and `rating.prompt.rate` are no longer read by iOS. They stay until Android drops its use. Android: never show a mood question before a review ask (WP Design spec section 9); re-derive the Play In-App Review trigger before taking these strings.
+- VERSION unchanged (no tag on this branch; the 3.1.4 cycle pins by commit).
+
 ### Fade expectations (iOS 3.1.4, wp314-w2-fadeexp; Don yes 11 Dec 2026)
 
 - `settings.crossfade.toggle.caption`: now says which songs overlap (Wedding Player Originals and imported files); `%d` is the crossfade length in seconds. `settings.crossfade.toggle.caption.noAppleMusic` (new): the iOS 17 and Mac Catalyst variant. WP Design spec 9.3 (11 Dec 2026) gives both keys the same sentence with no Apple Music claim, because an Apple Music song only crossfades when it was started a particular way.

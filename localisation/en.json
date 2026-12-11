@@ -286,7 +286,7 @@
   "allMoments.count":                          "YOUR %d MOMENTS",
 
   "trial.banner":                              "Previews only: tap to unlock",
-  "review.banner":                             "Love Wedding Player? Leave a review",
+  "review.banner":                             "Leave a review",
 
   "iPad.empty.addMusic":                       "Tap **Add Local Files** to import MP3, M4A, WAV, and AIFF files from your device, **Add Originals** for ceremony-ready tracks, or **Add Apple Music** to search your subscription.",
   "iPad.empty.selectMoment":                   "Select your moments in the sidebar, or add new moments using the **Edit Moments** button at the bottom of the sidebar.",
@@ -661,13 +661,17 @@
   "rating.prompt.title":                       "Enjoying Wedding Player?",
   "rating.prompt.body":                        "If Wedding Player is earning its place in your day, a quick rating helps other couples find it",
   "rating.prompt.rate":                        "Rate Wedding Player",
-  "rating.prompt.feedback":                    "Something not right? Tell us first",
+  "rating.prompt.feedback":                    "Send feedback",
   "rating.prompt.notNow":                      "Not Now",
+  "rating.feedback.noMail.title":              "Email us at support@weddingplayer.app",
+  "rating.feedback.noMail.body":               "Mail isn't set up on this device. You can send feedback from any email app.",
+  "rating.feedback.noMail.copy":               "Copy address",
+  "rating.feedback.noMail.ok":                 "OK",
 
   "postWedding.title":                         "Congratulations!",
   "postWedding.body":                          "We hope your day was everything\nyou dreamed of",
   "postWedding.callout":                       "If Wedding Player helped make your ceremony perfect, a review would mean the world to us.",
-  "postWedding.cta.review":                    "Leave a Review",
+  "postWedding.cta.review":                    "Write a review",
 
   "setupGuide.title":                          "GET STARTED",
   "setupGuide.intro.title":                    "How Wedding Player works",
