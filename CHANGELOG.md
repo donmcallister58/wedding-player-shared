@@ -4,6 +4,16 @@ All notable changes to `wedding-player-shared`. Format follows [Keep a Changelog
 
 ## Unreleased
 
+### Fade expectations (iOS 3.1.4, wp314-w2-fadeexp; Don yes 11 Dec 2026)
+
+- `settings.crossfade.toggle.caption`: now says which songs overlap (Originals and imported files, and Apple Music songs that play to their natural end); `%d` is the crossfade length in seconds. `settings.crossfade.toggle.caption.noAppleMusic` (new): the iOS 17 and Mac Catalyst variant.
+- `settings.fadeOut.label`: now "Fade duration" (the slider sets fade in too). `settings.fadeOut.caption`: names everything the slider drives. `settings.playback.footer` (new): a song only fades at its end when its own Fade out switch is on.
+- `trim.ending.*`, `trim.fadeIn.*`, `trim.fadeOut.*`, `trim.fadeDuration.footer` (new): the trim screen's "How this song ends" line and the renamed fade switches (copy that was hardcoded in iOS TrimEditSheet).
+- `ending.*` and `moment.endings.*` (new): the per-song ending cue (Crossfades, Fades out, Stops at m:ss, Loops) and the moment warning line in Setup and Rehearsal.
+- `momentInfo.crossfade` stays until Android drops its use (iOS no longer shows it).
+- Android: re-derive the ending truth table from the Android engine before taking these strings; do not ship the iOS sentences on trust (WP Design spec section 7).
+- VERSION unchanged (no tag on this branch; the 3.1.4 cycle pins by commit).
+
 ### Settings > Account plan clarity (iOS 3.1.4, wp314-acctplan; Don yes 3 Dec 2026)
 
 - `settings.account.premium.badge`: now "PAID ONCE" (was "ACTIVE MEMBER"). Full Access is a one-off purchase, and two couples have asked to cancel a subscription they never had.
