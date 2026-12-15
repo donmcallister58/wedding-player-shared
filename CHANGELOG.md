@@ -4,6 +4,15 @@ All notable changes to `wedding-player-shared`. Format follows [Keep a Changelog
 
 ## Unreleased
 
+### Paywall review carousel (iOS 3.1.4, wp314-w4-carousel; Don yes 11 and 15 Dec 2026)
+
+- `content/featured_reviews.json` (new): the six App Store reviews Don approved (WP Design spec 11 Dec, section 10 item 2), bundled and never fetched live. Each text is the full review or one contiguous passage, word for word; `cut` says where the app adds the display ellipses. `id`, `territory` and `createdDate` are for audit and are not shown. Only The Brownbill's `createdDate` carries seconds; the others are to the minute, from the ASC pull of 11 Dec 2026 16:06 UK.
+- `rating.reviews.heading.a11y` "Reviews from the App Store" and `rating.card.source` "App Store" (new): the carousel's visible heading and the source line on each card.
+- `rating.card.a11y` (new): "%1$d out of 5 stars. %2$@%3$@%4$@ By %5$@. App Store review." The joiner after the title (%3$@) is one space when the title already ends in `.`, `!`, `?` or `…` (trailing emoji ignored), otherwise a full stop and a space; the shown text (%4$@) gets a full stop when it has no end punctuation (WP Design ruling 15 Dec 2026, section 5).
+- No pause or play strings: the paywall carousel is swipe only, nothing moves on its own (WP Design ruling 15 Dec 2026).
+- Android: same file, same strings, a paged HorizontalPager with a 40 dp peek and dots, labelled "App Store" (Don yes 11 Dec 2026).
+- VERSION unchanged (no tag on this branch; the 3.1.4 cycle pins by commit).
+
 ### Review ask, Option A (iOS 3.1.4, wp314-w3-reviewask; Don yes 11 Dec 2026)
 
 - `review.banner`: now "Leave a review" (was "Love Wedding Player? Leave a review"). The banner no longer asks how the user feels.

@@ -667,6 +667,9 @@
   "rating.feedback.noMail.body":               "Mail isn't set up on this device. You can send feedback from any email app.",
   "rating.feedback.noMail.copy":               "Copy address",
   "rating.feedback.noMail.ok":                 "OK",
+  "rating.reviews.heading.a11y":               "Reviews from the App Store",
+  "rating.card.source":                        "App Store",
+  "rating.card.a11y":                          "%1$d out of 5 stars. %2$@%3$@%4$@ By %5$@. App Store review.",
 
   "postWedding.title":                         "Congratulations!",
   "postWedding.body":                          "We hope your day was everything\nyou dreamed of",
