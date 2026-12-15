@@ -133,6 +133,7 @@
   "onboarding.personalise.dateMode.tbc":      "Date TBC",
   "onboarding.personalise.cta.continue":      "Continue",
   "onboarding.personalise.disclaimer":        "You can change any of this later in Settings.",
+  "onboarding.stepper.a11y.value":            "Step %1$d of %2$d",
 
   "onboarding.pro.demoComplete.title":        "That's a run through of a sample ceremony",
   "onboarding.pro.demoComplete.body":         "Pick how you'd like to set the app up for your first real ceremony.",

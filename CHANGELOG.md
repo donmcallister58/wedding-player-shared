@@ -4,6 +4,11 @@ All notable changes to `wedding-player-shared`. Format follows [Keep a Changelog
 
 ## Unreleased
 
+### Onboarding step line, VoiceOver value (iOS 3.1.4, wp314-w4-a11yfollow; WP Design greyscale check addendum 28 Nov 2026)
+
+- `onboarding.stepper.a11y.value` (new): "Step %1$d of %2$d", the VoiceOver value of the Moments, Music, Wedding Day step line in the setup demo (for example "Step 2 of 3"). The label is the current act's name. Android: same value on its step line.
+- VERSION unchanged (no tag on this branch; the 3.1.4 cycle pins by commit).
+
 ### Paywall review carousel (iOS 3.1.4, wp314-w4-carousel; Don yes 11 and 15 Dec 2026)
 
 - `content/featured_reviews.json` (new): the six App Store reviews Don approved (WP Design spec 11 Dec, section 10 item 2), bundled and never fetched live. Each text is the full review or one contiguous passage, word for word; `cut` says where the app adds the display ellipses. `id`, `territory` and `createdDate` are for audit and are not shown. Only The Brownbill's `createdDate` carries seconds; the others are to the minute, from the ASC pull of 11 Dec 2026 16:06 UK.
