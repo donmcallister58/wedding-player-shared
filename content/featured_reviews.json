@@ -1,0 +1,67 @@
+{
+  "source": "appStore",
+  "appId": "6761370219",
+  "pulledAt": "2026-12-11T16:06:00Z",
+  "reviews": [
+    {
+      "id": "00000193-0252-6b03-67da-649600000000",
+      "rating": 5,
+      "title": "Amazing app",
+      "text": "Used for our wedding, very simply to use & made the music run smoothly for our ceremony! So helpful & polite also when we needed further support setting it up!",
+      "cut": "none",
+      "reviewerNickname": "The Brownbill’s",
+      "territory": "GBR",
+      "createdDate": "2026-10-04T08:58:44-07:00"
+    },
+    {
+      "id": "00000193-0252-6b03-67a9-a34600000000",
+      "rating": 5,
+      "title": "Deserves more recognition",
+      "text": "This app has made my job as a DJ a million times easier. Ceremonies are now totally stress free. These guys need way more recognition.",
+      "cut": "none",
+      "reviewerNickname": "PeterTheGreat277",
+      "territory": "USA",
+      "createdDate": "2026-10-03T12:54-07:00"
+    },
+    {
+      "id": "00000193-0252-6b03-3eae-288600000000",
+      "rating": 5,
+      "title": "Absolute lifesaver on our wedding day - worth every penny!",
+      "text": "Super easy to set up and use, it made our ceremony music run perfectly without any stress. It gave us one less thing to worry about on the big day and delivered complete peace of mind.",
+      "cut": "both",
+      "reviewerNickname": "A.Staples",
+      "territory": "GBR",
+      "createdDate": "2026-04-08T10:45-07:00"
+    },
+    {
+      "id": "00000193-0252-6b03-615d-0c1800000000",
+      "rating": 5,
+      "title": "Perfect App for Wedding DJs!",
+      "text": "I love that I can run everything right from my phone without having to bring a bunch of extra equipment.",
+      "cut": "both",
+      "reviewerNickname": "Apodaca72",
+      "territory": "USA",
+      "createdDate": "2026-09-06T10:25-07:00"
+    },
+    {
+      "id": "00000193-0252-6b03-688e-3b7e00000000",
+      "rating": 5,
+      "title": "Worked perfectly!",
+      "text": "It worked absolutely perfectly and meant that a friend could be in charge of bringing our vision to life.",
+      "cut": "both",
+      "reviewerNickname": "JoRB27",
+      "territory": "GBR",
+      "createdDate": "2026-10-07T10:50-07:00"
+    },
+    {
+      "id": "00000193-0252-6b03-5bb6-63b600000000",
+      "rating": 5,
+      "title": "Great app for weddings!",
+      "text": "Whoever created this app clearly understands what people actually need when managing music for an event.",
+      "cut": "both",
+      "reviewerNickname": "Ckgreenwoodnmhmc",
+      "territory": "USA",
+      "createdDate": "2026-08-13T10:41-07:00"
+    }
+  ]
+}

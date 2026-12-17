@@ -4,6 +4,47 @@ All notable changes to `wedding-player-shared`. Format follows [Keep a Changelog
 
 ## Unreleased
 
+### Onboarding step line, VoiceOver value (iOS 3.1.4, wp314-w4-a11yfollow; WP Design greyscale check addendum 28 Nov 2026)
+
+- `onboarding.stepper.a11y.value` (new): "Step %1$d of %2$d", the VoiceOver value of the Moments, Music, Wedding Day step line in the setup demo (for example "Step 2 of 3"). The label is the current act's name. Android: same value on its step line.
+- VERSION unchanged (no tag on this branch; the 3.1.4 cycle pins by commit).
+
+### Paywall review carousel (iOS 3.1.4, wp314-w4-carousel; Don yes 11 and 15 Dec 2026)
+
+- `content/featured_reviews.json` (new): the six App Store reviews Don approved (WP Design spec 11 Dec, section 10 item 2), bundled and never fetched live. Each text is the full review or one contiguous passage, word for word; `cut` says where the app adds the display ellipses. `id`, `territory` and `createdDate` are for audit and are not shown. Only The Brownbill's `createdDate` carries seconds; the others are to the minute, from the ASC pull of 11 Dec 2026 16:06 UK.
+- `rating.reviews.heading.a11y` "Reviews from the App Store" and `rating.card.source` "App Store" (new): the carousel's visible heading and the source line on each card.
+- `rating.card.a11y` (new): "%1$d out of 5 stars. %2$@%3$@%4$@ By %5$@. App Store review." The joiner after the title (%3$@) is one space when the title already ends in `.`, `!`, `?` or `…` (trailing emoji ignored), otherwise a full stop and a space; the shown text (%4$@) gets a full stop when it has no end punctuation (WP Design ruling 15 Dec 2026, section 5).
+- No pause or play strings: the paywall carousel is swipe only, nothing moves on its own (WP Design ruling 15 Dec 2026).
+- Android: same file, same strings, a paged HorizontalPager with a 40 dp peek and dots, labelled "App Store" (Don yes 11 Dec 2026).
+- VERSION unchanged (no tag on this branch; the 3.1.4 cycle pins by commit).
+
+### Review ask, Option A (iOS 3.1.4, wp314-w3-reviewask; Don yes 11 Dec 2026)
+
+- `review.banner`: now "Leave a review" (was "Love Wedding Player? Leave a review"). The banner no longer asks how the user feels.
+- `rating.prompt.feedback`: now "Send feedback" (was "Something not right? Tell us first"). One neutral label for everyone, never a mood split.
+- `postWedding.cta.review`: now "Write a review" (was "Leave a Review"). The button opens the App Store write-review page; it never calls the system rating prompt.
+- `rating.feedback.noMail.title` "Email us at support@weddingplayer.app", `rating.feedback.noMail.body`, `rating.feedback.noMail.copy` "Copy address", `rating.feedback.noMail.ok` "OK" (new): the alert shown when Send feedback is tapped and the device has no Mail account, so the tap is never silent.
+- iOS retires its rating pre-prompt sheet, so `rating.prompt.title`, `rating.prompt.body` and `rating.prompt.rate` are no longer read by iOS. They stay until Android drops its use. Android: never show a mood question before a review ask (WP Design spec section 9); re-derive the Play In-App Review trigger before taking these strings.
+- VERSION unchanged (no tag on this branch; the 3.1.4 cycle pins by commit).
+
+### Fade expectations (iOS 3.1.4, wp314-w2-fadeexp; Don yes 11 Dec 2026)
+
+- `settings.crossfade.toggle.caption`: now says which songs overlap (Wedding Player Originals and imported files); `%d` is the crossfade length in seconds. `settings.crossfade.toggle.caption.noAppleMusic` (new): the iOS 17 and Mac Catalyst variant. WP Design spec 9.3 (11 Dec 2026) gives both keys the same sentence with no Apple Music claim, because an Apple Music song only crossfades when it was started a particular way.
+- `settings.fadeOut.label`: now "Fade duration" (the slider sets fade in too). `settings.fadeOut.caption`: names everything the slider drives. `settings.playback.footer` (new): a song only fades at its end when its own Fade out switch is on.
+- `trim.ending.*`, `trim.fadeIn.*`, `trim.fadeOut.*`, `trim.fadeDuration.footer` (new): the trim screen's "How this song ends" line and the renamed fade switches (copy that was hardcoded in iOS TrimEditSheet).
+- `ending.*` and `moment.endings.*` (new): the per-song ending cue (Crossfades, Fades out, Stops at m:ss, Loops) and the moment warning line in Setup and Rehearsal.
+- `momentInfo.crossfade` stays until Android drops its use (iOS no longer shows it).
+- Android: re-derive the ending truth table from the Android engine before taking these strings; do not ship the iOS sentences on trust (WP Design spec section 7).
+- VERSION unchanged (no tag on this branch; the 3.1.4 cycle pins by commit).
+
+### Settings > Account plan clarity (iOS 3.1.4, wp314-acctplan; Don yes 3 Dec 2026)
+
+- `settings.account.premium.badge`: now "PAID ONCE" (was "ACTIVE MEMBER"). Full Access is a one-off purchase, and two couples have asked to cancel a subscription they never had.
+- `settings.account.premium.caption` (new): "No subscription, so nothing renews and there's nothing to cancel." Shown under the Full Access title. iOS and Android.
+- `settings.account.venue.renews` "Renews on %@", `settings.account.venue.trialEnds` "Free month ends on %@. Renews after that unless you cancel.", `settings.account.venue.ends` "Ends on %@. It won't renew.", `settings.account.venue.familyShared` "Shared with you through Family Sharing." (new): the Pro caption, from StoreKit subscription status. `%@` is a long date in the user's locale ("4 January 2027"). iOS only (Play Billing gives no renewal date on the device).
+- `settings.account.manage.title` "Manage Subscription", `settings.account.manage.caption` "Change your plan or cancel.", `settings.account.manage.a11yHint.ios` / `.android` (new): the Pro row that opens Apple's or Google Play's own subscription page.
+- VERSION unchanged (no tag on this branch; the 3.1.4 cycle pins by commit).
+
 ### Paywall close button (iOS 3.1.3, paywall122)
 
 - `paywall.dismiss.a11y`: now "Close" (was "Dismiss"), the VoiceOver label of the close (X) button. iOS reads it on the Full Access paywall and on the note from Don and Nic (TeamNoteView); Android picks up the same value from this file. Value change only, no new key, so VERSION stays 1.0.112 (Don 2026-10-31).
