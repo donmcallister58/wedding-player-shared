@@ -4,6 +4,16 @@ All notable changes to `wedding-player-shared`. Format follows [Keep a Changelog
 
 ## Unreleased
 
+### Settings > Playback simplification and ending labels (iOS 3.1.4 RC rework, wp314-rc-rework-code; Don approved 18 Dec 2026)
+
+- `settings.crossfade.caption.short` "Overlaps Originals and imported files by %ds.", `settings.liveFadeConfirm.caption.short` "Confirm before Fade Out runs." and `settings.fadeOut.caption.short` "Applies to Fade Out, Next Track and song fades." (new): the three one-line captions on Settings > Playback (WP Design ruling 18 Dec 2026). No Apple Music claim.
+- `settings.howFadesWork.row`, `settings.howFadesWork.title` "How fades work", and `settings.howFadesWork.crossfade` (`%d` = crossfade seconds), `settings.howFadesWork.duration`, `settings.howFadesWork.songEnds`, `settings.howFadesWork.songEnds.heading` "How each song ends" (new): the How fades work row at the bottom of the Playback card and the detail screen it pushes. The four-line footer below the card is removed.
+- `settings.crossfade.toggle.caption`, `settings.crossfade.toggle.caption.noAppleMusic`, `settings.fadeOut.caption` and `settings.playback.footer` are no longer read by iOS. They stay until Android drops its use.
+- `trim.ending.appleMusicCrossfadeHeld` "Plays to the end, or crossfades into the next song." (new): HOW THIS SONG ENDS is never hidden on the trim screen; a song matching held truth table row 4 (Apple Music into Apple Music, crossfade on) shows this line (WP Design Amendment 2, 18 Dec 2026).
+- `ending.mayCrossfade` "May crossfade", `ending.mayCrossfade.a11y`, `ending.playsToEnd` "Plays to end" and `ending.playsToEnd.a11y` (new): Edit Tracks never leaves a row blank. Moment cards stay quiet for both.
+- Android: same structure and strings; re-derive held row 4 from the Android engine before showing "May crossfade".
+- VERSION unchanged (no tag on this branch; the 3.1.4 cycle pins by commit).
+
 ### Onboarding step line, VoiceOver value (iOS 3.1.4, wp314-w4-a11yfollow; WP Design greyscale check addendum 28 Nov 2026)
 
 - `onboarding.stepper.a11y.value` (new): "Step %1$d of %2$d", the VoiceOver value of the Moments, Music, Wedding Day step line in the setup demo (for example "Step 2 of 3"). The label is the current act's name. Android: same value on its step line.
